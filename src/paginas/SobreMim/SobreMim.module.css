@@ -1,0 +1,50 @@
+.fotoSobreMim{
+    float: left;
+    margin: 0 1.5rem 1rem 0;
+    width: 200px;
+    max-width: 100%;
+    border-radius: 0;
+}
+.minhaFoto{
+    width: 100%;
+    border-radius: 50%;
+}
+
+.subtitulo{
+    margin-bottom: 2.5rem;
+    font-size: 2.5rem;
+}
+
+.paragrafo{
+    text-align: justify;
+    font-size: 1.5rem;
+    line-height: 2.25rem;
+    margin-bottom: 1.5rem;
+}
+
+@media (max-width: 774px){
+    .fotoSobreMim{
+        width: 140px;
+    }
+
+    .paragrafo{
+        margin-bottom: 2rem;
+    }
+}
+
+@media (max-width: 774px){
+    .fotoSobreMim{
+        width: 140px;
+    }
+
+    .subtitulo{
+        font-size: 1.5rem;
+        line-height: 2rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .paragrafo{
+        font-size: 1rem;
+        line-height: 1.75rem;
+    }
+}

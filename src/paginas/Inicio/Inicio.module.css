@@ -1,0 +1,25 @@
+.post{
+    padding: 0 6rem 3.625rem;
+    display: grid;
+    grid-template-columns: repeat(4, 282px);
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: -2.5rem;
+}
+
+@media (max-width: 1100px){
+    .post{
+        margin-top: 0;
+        padding: 2rem 1.5rem 3.625rem;
+        grid-template-columns: repeat(2, 336px);
+        justify-content: center;
+    }
+
+}
+
+@media (max-width: 744px){
+    .post{
+        padding: 2rem 1rem 3rem;
+        grid-template-columns: 1fr;
+    }
+}

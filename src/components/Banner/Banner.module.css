@@ -1,0 +1,114 @@
+.banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  padding: 4.5rem 6rem;
+  color: var(--branco);
+  background-color: var(--azul-escuro);
+}
+
+.titulo {
+  font-size: clamp(2.5rem, 4vw, 4.5rem);
+  line-height: 1.05;
+  margin: 0;
+}
+
+.paragrafo {
+  max-width: 42rem;
+  margin-top: 1.5rem;
+  font-size: 1.05rem;
+  line-height: 1.85;
+  
+}
+
+.imagens {
+  position: relative;
+  min-height: 380px;
+  width: min(45rem, 100%);
+}
+
+.minhaFoto {
+  position: relative;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  z-index: 2;
+}
+
+.circuloColorido {
+  position: absolute;
+  right: -4.5rem;
+  top: 2rem;
+  width: 360px;
+  z-index: 1;
+}
+
+@media (max-width: 1100px) {
+  .banner {
+    padding: 3.5rem 1.5rem;
+  }
+
+  .titulo {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+  }
+
+  .paragrafo {
+    margin-bottom: 1.5rem;
+  }
+
+  .imagens {
+    height: 338px;
+  }
+
+  .imagens > .minhaFoto {
+    width: 30vw;
+    height: 30vw;
+  }
+
+  .imagens > .circuloColorido {
+    right: 10vw;
+    width: 35vw;
+  } 
+}
+
+@media (max-width: 744px) {
+  .banner {
+    padding: 2rem 1rem;
+    display: block;
+  }
+
+  .titulo {
+    margin-bottom: 2rem;
+  }
+
+  .paragrafo {
+    margin-bottom: 2rem;
+  }
+
+  .imagens {
+    height: 307px;
+  }
+
+  .imagens > .minhaFoto,
+  .imagens > .circuloColorido {
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+  }
+
+  .imagens > .minhaFoto {
+    width: 240px;
+    height: 240px;
+    transform: translate(5rem, 0px);
+  }
+
+  .imagens > .circuloColorido {
+    width: 240px;
+    transform: translate(-1.5rem, 0px);
+
+  }
+}
